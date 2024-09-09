@@ -1,8 +1,8 @@
-### Meeting Time and Mode of Communication:
+### Meeting Time and Mode of Communication
 * Meeting Days and Time:
 * Mode of Communication: Discord
 
-### Project Details:
+### Project Details
 * Platform:
 * IDE:
 * Backend:

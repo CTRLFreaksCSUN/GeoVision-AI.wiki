@@ -3,3 +3,4 @@ Create an AI-generated program that will scan an image of a building, artifact, 
 
 ### **Technologies**
 ### **Client**
+Start up

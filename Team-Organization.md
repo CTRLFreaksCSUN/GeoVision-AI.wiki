@@ -6,7 +6,7 @@
 * Platform: Windows, macOS, Android, IOS
 * IDE: Microsoft Visual Studio
 * Backend: Not needed
-* Libraries: OpenCV, TensorFlow, NumPy, Tkinter/TTkBootstrap 
+* Libraries: OpenCV, TensorFlow, Tkinter/TTkBootstrap 
 * APIs: Azure AI Vision, TensorFlow
 * Package Manager: pip (v24.2)
 

@@ -3,9 +3,9 @@
 * Mode of Communication: Discord
 
 ### Project Details
-* Platform:
-* IDE:
-* Backend:
+* Platform: Windows, macOS, Android, IOS
+* IDE: Microsoft Visual Studio
+* Backend: Not needed
 * Libraries: OpenCV
-* APIs:
-* Package Manager:
+* APIs: Azure AI Vision
+* Package Manager: pip (v24.2)

@@ -3,7 +3,7 @@
 * Mode of Communication: Discord
 
 ### Project Details
-* Platform: Windows, macOS, Android, IOS
+* Platform: Windows and Mac OS
 * IDE: Microsoft Visual Studio
 * Backend: Not needed
 * Libraries: OpenCV, TensorFlow, Tkinter/TTkBootstrap 
@@ -11,7 +11,7 @@
 * Package Manager: pip (v24.2)
 
 ### Team Roles
-* Jessica Babos: 
+* Jessica Babos: Project Manager, Editor, Tester, Analyst, Application Developer
 * Andrew Hua:
 * Kenneth Riles: Backend developer, Researcher, Tester
 * Shadi Zgheib:

@@ -7,7 +7,7 @@
 * IDE: Microsoft Visual Studio
 * Backend: Not needed
 * Libraries: OpenCV, TensorFlow, Tkinter/TTkBootstrap 
-* APIs: Azure AI Vision, TensorFlow
+* APIs: Azure AI Vision, TensorFlow, Google Maps API
 * Package Manager: pip (v24.2)
 
 ### Team Roles

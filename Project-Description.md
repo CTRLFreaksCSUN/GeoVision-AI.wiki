@@ -3,7 +3,7 @@ Create an AI-generated program that will scan an image of a building, artifact, 
 
 ### **Technologies**
 * Libraries: OpenCV, TensorFlow, Tkinter/TTkBootstrap
-* APIs: Azure AI Vision, TensorFlow
+* APIs: Azure AI Vision, TensorFlow, Google Maps API
 * IDE: Microsoft Visual Studio
 * Testing environment(s): Microsoft Visual Studio, Windows command prompt/PowerShell
 ### **Client**

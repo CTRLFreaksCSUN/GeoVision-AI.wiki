@@ -12,7 +12,7 @@
 
 ### Team Roles
 * Jessica Babos: Project Manager, Editor, Tester, Analyst, Application Developer
-* Andrew Hua:
+* Andrew Hua: Application Developer, Tester, Analyst
 * Kenneth Riles: Backend developer, Researcher, Tester
 * Shadi Zgheib:
 * Zachary Mclaughlin:

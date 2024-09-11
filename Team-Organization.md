@@ -14,5 +14,5 @@
 * Jessica Babos: Project Manager, Editor, Tester, Analyst, Application Developer
 * Andrew Hua: Application Developer, Tester, Analyst
 * Kenneth Riles: Backend developer, Researcher, Tester
-* Shadi Zgheib:
+* Shadi Zgheib: Backend, ML/AI developer, Tester 
 * Zachary Mclaughlin:

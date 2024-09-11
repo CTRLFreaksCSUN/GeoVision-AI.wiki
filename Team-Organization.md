@@ -4,10 +4,10 @@
 
 ### Project Details
 * Platform: Windows and Mac OS
-* IDE: Microsoft Visual Studio
+* IDE: Microsoft Visual Studio, VSCode
 * Backend: Not needed
-* Libraries: OpenCV, TensorFlow, Tkinter/TTkBootstrap 
-* APIs: Azure AI Vision, TensorFlow, Google Maps API
+* Libraries: OpenCV, Tkinter/TTkBootstrap 
+* APIs: Azure AI Vision, Google Maps API
 * Package Manager: pip (v24.2)
 
 ### Team Roles

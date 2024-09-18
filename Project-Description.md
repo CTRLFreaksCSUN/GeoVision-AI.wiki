@@ -3,7 +3,7 @@ Create an AI-generated desktop program that will scan an image of a building, ar
 
 ### **Technologies**
 * Libraries: OpenCV, Tkinter/TTkBootstrap
-* APIs: Azure AI Vision, Google Maps API, 
+* APIs: Azure AI Vision, Google Maps API, GPT 4.0 vision
 * Frameworks: Azure, Tensorflow
 * IDE: Microsoft Visual Studio, VSCode
 * Testing environment(s): Microsoft Visual Studio, VSCode, Windows command prompt/PowerShell

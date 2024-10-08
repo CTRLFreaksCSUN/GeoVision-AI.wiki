@@ -20,15 +20,18 @@ User has the option to modify settings for the most desirable results or to chan
 
 Results are shown above based on the image file processed.
 
-## Web Application Architecture diagram
+## Desktop Application Architecture diagram
 ## UML diagrams
 ## Design patterns
 
 # Implementation
-## Libraries
+## Languages and Libraries
+
+This will be an artificial intelligence geared towards producing accurate results with Image Processing, Object Detection, and navigational software. It will be accessible via desktop platforms (Windows) programmed with Python, which will utilize third-party libraries offered by Microsoft Azure AI services and some machine-learning utilities from the OpenCV module. For frontend purposes, this program will also incorporate libraries, such as Tkinter and TTkBootstrap, to setup the basic UI.
 ## Frameworks
+
+This program aims to be as visually friendly to casual users as possible. Therefore, the Flutter framework will be used to add more style and appeal for many users alike. This framework will assume most of the frontend for the layout of this program, thus representing a commercial view that will meet the demands of the clients.
 ## APIs
-## Languages
 ## Databases
 ## Package manager
 

@@ -1,9 +1,24 @@
 # Design
 ## Views
 ![homepage](https://github.com/user-attachments/assets/9d8b6f73-ec3e-4e54-85fd-cda86372a436)
-![imageupload](https://github.com/user-attachments/assets/80e623e8-8d05-4555-96cf-b8d157c8498b)
+
+User loads program and app login page is displayed.
+
 ![register](https://github.com/user-attachments/assets/a6284b7c-0c9a-4db7-a166-c02190ff88ee)
+
+If user does not currently own an account, they are taken to register page to create new account.
+
+![imageupload](https://github.com/user-attachments/assets/80e623e8-8d05-4555-96cf-b8d157c8498b)
+
+User is logged in and is able to use app features, such as: uploading/dragging and dropping an image file.
+
+![settings](https://github.com/user-attachments/assets/5333ac73-d6db-4388-a831-87d6b8a2be40)
+
+User has the option to modify settings for the most desirable results or to change their account information.
+
 ![results](https://github.com/user-attachments/assets/72489215-12fe-4265-a7d8-991752b7909f)
+
+Results are shown above based on the image file processed.
 
 ## Web Application Architecture diagram
 ## UML diagrams

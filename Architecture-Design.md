@@ -3,6 +3,7 @@
 ## Web Application Architecture diagram
 ## UML diagrams
 ## Design patterns
+
 # Implementation
 ## Libraries
 ## Frameworks
@@ -10,5 +11,6 @@
 ## Languages
 ## Databases
 ## Package manager
+
 # Assigned tasks
 ## Group members:

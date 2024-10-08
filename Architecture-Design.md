@@ -14,3 +14,8 @@
 
 # Assigned tasks
 ## Group members:
+* Jessica Babos:
+* Andrew Hua:
+* Kenneth Riles:
+* Shadi Zgheib:
+* Zachary Mclaughlin:

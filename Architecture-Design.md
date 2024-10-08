@@ -15,7 +15,6 @@
 # Assigned tasks
 ## Group members:
 * Jessica Babos:
-\nRole:
 * Andrew Hua:
 * Kenneth Riles:
 * Shadi Zgheib:

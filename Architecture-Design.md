@@ -12,8 +12,8 @@
 ## Package manager
 # Assigned tasks
 ## Group members:
-Jessica Babos: 
-Andrew Hua: 
-Kenneth Riles:
-Shadi Zgheib:
+###Jessica Babos: 
+###Andrew Hua: 
+###Kenneth Riles:
+###Shadi Zgheib:
 Zachary M:

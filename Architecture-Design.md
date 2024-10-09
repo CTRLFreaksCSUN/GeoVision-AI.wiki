@@ -28,18 +28,23 @@ Results are shown above based on the image file processed.
 ## Languages and Libraries
 
 This will be an artificial intelligence geared towards producing accurate results with image processing, object detection, and navigational software. It will be accessible via desktop platforms (Windows) programmed with Python, which will utilize third-party libraries offered by Microsoft Azure AI services and some machine-learning utilities from the OpenCV module. For frontend purposes, this program will also incorporate libraries, such as Tkinter and TTkBootstrap, to setup the basic UI.
+* Languages: Python 
+* Libraries: Azure, OpenCV, Tkinter, TTkBootstrap
 ## Frameworks
 
 This program aims to be as visually friendly to casual users as possible. Therefore, the Flutter framework will be used to add more style and appeal for many users alike. This framework will assume most of the frontend for the layout of this program, thus representing a commercial view that will meet the demands of the clients.
+* Frameworks: Flutter
 ## APIs
 
 As mentioned above, Microsoft Azure AI services will be vital for developing the artificial intelligence. One of these services is a Python-compatible API under the alias, Azure AI Vision. It is an enhanced version of Computer Vision, which will take advantage of image processing, object detection, and spatial analysis to help pinpoint the right location on a map.
 
 Python also contains a Google Maps API for automated navigational features, which will help facilitate the production of instantaneous and accurate results for meeting the clients' requirements.
+* APIs: Azure AI Vision, Google Maps API
 ## Databases
 ## Package manager
 
 The pip(v24.2) package management system is the main tool used for installing packages in Python, which can be used remotely via the Windows Shell. It will be the primary medium for installing libraries from Azure, OpenCV, Tkinter, TTkBootstrap, and the Google Maps API.
+* Package manager: pip(v24.2)
 
 # Assigned tasks
 ## Group members:

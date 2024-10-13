@@ -21,6 +21,8 @@ User has the option to modify settings for the most desirable results or to chan
 Results are shown above based on the image file processed.
 
 ## Desktop Application Architecture diagram
+
+![GeoVision_AppArch](https://github.com/user-attachments/assets/b7ffd56e-4e73-4595-adb3-d692fb5771be)
 ## UML diagrams
 ## Design patterns
 

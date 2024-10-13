@@ -24,32 +24,99 @@ Results are shown above based on the image file processed.
 ## UML diagrams
 ## Design patterns
 
-# Implementation
-## Languages and Libraries
+# Languages/Frameworks/Libraries/Services/APIs:
+## Technology Stack:
+* Frontend: Flutter
+* Backend: Python (OpenCV, Azure AI Vision integration)
+* Database: SQLite/JSON for local storage. Cloud DB
+* AI Processing: OpenCV, Azure AI Vision API
+* Mapping Service: Google Maps API (via Flutter web or external browser)
+* Package Manager: pip (for Python dependencies)
+### 1. User Interface Layer (UI)
+* Technology: Flutter (Desktop Support), TTkBootstrap for integration with Python components
+* Purpose: The Flutter framework will provide a modern, cross-platform UI with a consistent look and feel across devices.
 
-This will be an artificial intelligence geared towards producing accurate results with image processing, object detection, and navigational software. It will be accessible via desktop platforms (Windows) programmed with Python, which will utilize third-party libraries offered by Microsoft Azure AI services and some machine-learning utilities from the OpenCV module. For frontend purposes, this program will also incorporate libraries, such as Tkinter and TTkBootstrap, to setup the basic UI.
-* Languages: Python 
-* Libraries: Azure, OpenCV, Tkinter, TTkBootstrap
-## Frameworks
 
-This program aims to be as visually friendly to casual users as possible. Therefore, the Flutter framework will be used to add more style and appeal for many users alike. This framework will assume most of the frontend for the layout of this program, thus representing a commercial view that will meet the demands of the clients.
-* Frameworks: Flutter
-## APIs
+Main Features:
+* File Upload Search Bar: Allows users to upload an image of a building, artifact, or landscape. Users will also be able to drag and drop file into search bar
+* Settings Menu: Users can choose between Map View or Street View to visualize the identified location as well as edit account information.
+* Search Button: Initiates the process of analyzing the image and searching for the location.
+* Result Display Widget: Shows the identified place's name (city, country, etc.) and includes a view in google maps of where the image is located.
+* Interactive Map Button: Redirects the user to Google Maps based on the identification result.
+### 2. Image Processing Layer
+* Technology: OpenCV, Azure AI Vision API
+* Purpose: Image processing and object detection.
 
-As mentioned above, Microsoft Azure AI services will be vital for developing the artificial intelligence. One of these services is a Python-compatible API under the alias, Azure AI Vision. It is an enhanced version of Computer Vision, which will take advantage of image processing, object detection, and spatial analysis to help pinpoint the right location on a map.
 
-Python also contains a Google Maps API for automated navigational features, which will help facilitate the production of instantaneous and accurate results for meeting the clients' requirements.
-* APIs: Azure AI Vision, Google Maps API
-## Databases
-## Package manager
+Preprocessing (OpenCV):
+* Image resizing, grayscale conversion, and noise reduction for optimal analysis.
+* Object Detection: Detect landmarks or objects using feature extraction algorithms (e.g., SIFT, ORB).
 
-The pip(v24.2) package management system is the main tool used for installing packages in Python, which can be used remotely via the Windows Shell. It will be the primary medium for installing libraries from Azure, OpenCV, Tkinter, TTkBootstrap, and the Google Maps API.
-* Package manager: pip(v24.2)
 
-# Assigned tasks
-## Group members:
-* Jessica Babos:
-* Andrew Hua:
-* Kenneth Riles:
-* Shadi Zgheib:
-* Zachary Mclaughlin:
+Azure AI Vision API:
+* Object Recognition: Use Azure AI Vision's cloud capabilities for advanced object recognition and to retrieve related metadata.
+* Fallback: If no match is found locally, it queries Azure's cloud services.
+### 3. Internal Database
+* Technology: SQLite (integrated with Flutter via SQLite package) or JSON
+* Purpose: Stores local image data and associated metadata (such as location).
+
+
+Structure:
+* Image Storage: Images stored in a hashed format with quick access.
+* Metadata: Stores information such as the object name, associated location, and map coordinates.
+* Feature Matching Algorithm: Uses descriptors from OpenCV to match the image features locally before querying the cloud.
+### 4. AI Image Matching Logic
+* Technology: OpenCV, Azure AI Vision API
+* Purpose: AI-based image matching algorithm.
+
+
+Steps:
+1. Preprocessing: OpenCV is used to preprocess and extract features from the uploaded image.
+2. Feature Matching: Local database search using feature descriptors to match images and metadata.
+3. Azure Vision Fallback: If no match is found locally, the Azure AI Vision API will handle the recognition using its cloud database.
+4. Result Verification: The matching result is verified and location data (e.g., country, city, landmark) is returned.
+### 5. External APIs Layer
+* Technology: Google Maps API
+* Purpose: Displays the identified location in Google Maps.
+
+
+Map or Street View Integration:
+* Based on user selection, the app will generate a URL with either Map View or Street View coordinates.
+* Geocoding API: Converts the identified location (latitude, longitude) to a format Google Maps can use.
+
+
+Flutter Webview Plugin: For users to open a browser or embedded web view for Google Maps interaction.
+### 6. Workflow
+1. Create an Account: User will sign up providing first and last name, email, and create a password. 
+2. Image Input: The user uploads an image through the Flutter UI.
+3. Image Processing: OpenCV performs preprocessing and object detection. Azure AI Vision API is called for external recognition if needed.
+4. Database Search: Local image features are matched with those in the internal SQLite database. AI search
+5. Location Identification: Upon matching, the app displays the place's name and information in the Flutter UI.
+6. Maps Display: The user chooses between Map View or Street View in Google Maps. Flutter launches the appropriate view via the Google Maps API.
+7. User Interaction: Users can explore the identified location via Google Maps.
+
+
+# Need to add security compliance
+# Package Manager
+
+
+pip (v24.2):
+* Use pip to install necessary libraries like OpenCV, Azure SDK, and Google Maps Python Client.
+
+
+# Task Assignments
+* Jessica Babos: Project Manager, Editor, Tester, Analyst, Application Developer. ShowResults, LogOut
+* Andrew Hua: Application Developer, Tester, Analyst. CreateAccount
+* Kenneth Riles: Backend developer, Researcher, Tester. UpdateAccountInfo
+* Shadi Zgheib: Backend, ML/AI developer, Tester. Search, InsertImage
+* Zachary Mclaughlin: Full Stack Developer, Framework Tester. ForgotPassword, ResumeSearch
+# Needed Methods
+* CreateAccount
+* ForgotPassword
+* LogOut
+* UpdateAccountInfo
+* Search
+* InsertImage
+* ShowResults
+* ResumeSearch
+

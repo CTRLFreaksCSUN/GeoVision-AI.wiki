@@ -57,7 +57,7 @@ Azure AI Vision API:
 * Object Recognition: Use Azure AI Vision's cloud capabilities for advanced object recognition and to retrieve related metadata.
 * Fallback: If no match is found locally, it queries Azure's cloud services.
 ### 3. Internal Database
-* Technology: SQLite (integrated with Flutter via SQLite package) or JSON
+* Technology: MongoDB (integrated with Flutter via MongoDB Realm SDK) or JSON
 * Purpose: Stores local image data and associated metadata (such as location).
 
 
@@ -90,7 +90,7 @@ Flutter Webview Plugin: For users to open a browser or embedded web view for Goo
 1. Create an Account: User will sign up providing first and last name, email, and create a password. 
 2. Image Input: The user uploads an image through the Flutter UI.
 3. Image Processing: OpenCV performs preprocessing and object detection. Azure AI Vision API is called for external recognition if needed.
-4. Database Search: Local image features are matched with those in the internal SQLite database. AI search
+4. Database Search: Local image features are matched with those in the internal MongoDB database. AI search
 5. Location Identification: Upon matching, the app displays the place's name and information in the Flutter UI.
 6. Maps Display: The user chooses between Map View or Street View in Google Maps. Flutter launches the appropriate view via the Google Maps API.
 7. User Interaction: Users can explore the identified location via Google Maps.

@@ -28,7 +28,7 @@ Results are shown above based on the image file processed.
 ## Technology Stack:
 * Frontend: Flutter
 * Backend: Python (OpenCV, Azure AI Vision integration)
-* Database: MongoDB/JSON for local storage. Cloud DB
+* Database: MongoDB for local storage. Cloud DB
 * AI Processing: OpenCV, Azure AI Vision API
 * Mapping Service: Google Maps API (via Flutter web or external browser)
 * Package Manager: pip (for Python dependencies)

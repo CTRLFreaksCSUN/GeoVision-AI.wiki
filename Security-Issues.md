@@ -1,4 +1,4 @@
-1. The user could lose their account information from a cyber attack if they decide to not save it into the cloud.
+The user could lose their account information from a cyber attack if they decide to not save it into the cloud.
 * Mitigation: Implement a secure password policy, and require MFA
 2. An unauthenticated user could get blocked from some client-specified services (such as changing their email or password).
 *Mitigation: Make users verify that it is them requesting the change of password via MFA.

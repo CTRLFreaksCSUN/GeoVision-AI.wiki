@@ -1,7 +1,7 @@
-The user could lose their account information from a cyber attack if they decide to not save it into the cloud.
+-The user could lose their account information from a cyber attack if they decide to not save it into the cloud.
 * Mitigation: Implement a secure password policy, and require MFA
 
-An unauthenticated user could get blocked from some client-specified services (such as changing their email or password).
+-An unauthenticated user could get blocked from some client-specified services (such as changing their email or password).
 * Mitigation: Make users verify that it is them requesting the change of password via MFA.
 
 If a user decides to save their username and password in cookies (so they won’t have to login next time), then their data is at risk of getting stolen.
@@ -11,7 +11,7 @@ Google Maps API could expose the client’s location to hackers attempting to sp
 * Mitigation: disable location tracking when not using the app.
 
 Server maintenance could delay or disable user progress in the application.
-* Mitigation:
+* Mitigation: Schedule maintenance during periods of low user activity, such as late at night when the fewest users are likely to be affected.
 
 Users may upload sensitive or personal images that contain identifiable information or sensitive locations. 
 * Mitigation: ensure end to end encryption.

@@ -9,6 +9,7 @@ If a user decides to save their username and password in cookies (so they won’
 
 Google Maps API could expose the client’s location to hackers attempting to spy on the user.
 * Mitigation: disable location tracking when not using the app.
+
 Server maintenance could delay or disable user progress in the application.
 * Mitigation:
 

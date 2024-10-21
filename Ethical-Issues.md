@@ -8,3 +8,5 @@
 * Location information should be converted into a hash value via one-way encryption, such that the app developers or hackers are unable to decrypt them.
 * Developers should gain a certificate authority to be trusted with securing server connections and protecting private information from misuse.
 * This software will only share details of the town, city, region, country and continent where the snapshot is taken (no addresses).
+
+## Does this software meet user expectations?

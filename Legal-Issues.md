@@ -1,17 +1,10 @@
 ## Legal concerns
-* Crackers could steal user passwords and location information.
-* Users could upload/leak pornographic/scandalous images online.
-* Images of fake artifacts could be used for acts of forgery (deceives the public into believing the artifact is real based on the received location).
+(Inappropriet Images) Users could upload/leak pornographic/scandalous images online.
+*Solution: Use real-time image scanning to analyze uploaded content before it's accepted. If inappropriate content is detected, the upload is rejected immediately, and the user receives an error message.
 
-## Possible cyberattacks
-* DoS attacks
-* Session hijacking
-* Spyware (keyloggers, stalkerware, etc..)
-* Doxxing
-* Man-in-the-middle attacks
+(Data Protection/Privacy Laws) If the program collects or processes images of individuals, buildings, or other personal data, it could fall under regulations like the General Data Protection Regulation (GDPR) or California Consumer Privacy Act (CCPA).
+*Solution: Comply with data protection laws by implementing data anonymization techniques (ex. blurring faces, license plates, addresses), obtaining explicit consent from users before processing personal data, and allowing users to request the deletion of their data. Provide a clear privacy policy that outlines data usage, retention, and user rights. 
 
-## How to resolve
-* 
 ## Third-party software
 * Microsoft Azure
 * MongoDB

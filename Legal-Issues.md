@@ -1,5 +1,6 @@
 ## Legal concerns
-(Inappropriet Images) Users could upload/leak pornographic/scandalous images online.
+(Inappropriate Images) Users could upload/leak pornographic/scandalous images online.
+
 *Solution: Use real-time image scanning to analyze uploaded content before it's accepted. If inappropriate content is detected, the upload is rejected immediately, and the user receives an error message.
 
 (Data Protection/Privacy Laws) If the program collects or processes images of individuals, buildings, or other personal data, it could fall under regulations like the General Data Protection Regulation (GDPR) or California Consumer Privacy Act (CCPA).

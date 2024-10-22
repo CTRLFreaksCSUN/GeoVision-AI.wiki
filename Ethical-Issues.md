@@ -19,7 +19,7 @@
 (Cultural Sensitivity) The program might identify culturally significant or sacred locations (e.g., religious sites, indigenous lands) and share them with users who may misuse or disrespect the location.
 * Solution: Offer guidelines for respectful usage of sensitive locations.
 
-## Preventing misuse by some users to harm others or the public
+## Preventing Misuse by Some Users to Harm Others or the Public
 (Potential for Surveillance/Stalking) The program could be misused for surveillance or to track down specific locations of individuals or organizations, particularly in cases where a user might upload images with the intent of locating someone without their consent.
 
 * Solution: Restrict the program’s use to images of public spaces or landmarks and avoid identifying private residences or non-public spaces. Implement policies and terms of service that clearly prohibit using the tool for surveillance purposes.

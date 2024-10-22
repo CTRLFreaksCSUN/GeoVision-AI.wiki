@@ -11,13 +11,29 @@
 (Sensitive Locations) The identification of certain locations, such as military bases or government installations, can pose national security risks.
 * Solution: Implement restrictions to avoid identifying and showing sensitive or restricted locations. Regularly update the database to exclude high security or classified areas. 
 
+(Right to Be Forgotten) Users or property owners may want to request that their images or locations be removed from the internal database, invoking their right to be forgotten under laws such as the GDPR.
+* Create a process for users to request the removal of specific images from the internal database. Ensure that the program respects users’ rights to control their data. 
 
 ## Third-party software
 * Microsoft Azure
 * MongoDB
 * Flutter
+
 ## Intellectual property constraints
 * For testing and applying resources from Azure and MongoDB third-party libraries, it comes with a price.
 * The Azure API charges $0.000016 per GB-s at execution time (after the free trial period has passed).
 * MongoDB has two options: The first is $0.08 per hour and the max storage is 10GB with 2GB of ram. The second option is $0.10 per 1M reads. 
 * The max storage for this plan is 1TB with auto scaling ram. 
+
+## Can users use your app to break the law, post copyrighted works on your web app, steal information, etc.?
+(Misuse for Criminal Activity) The program could be misused for illegal purposes, such as scouting locations for theft, vandalism, or other criminal activities by allowing users to easily identify and locate specific places.
+* Solution: Develop a terms of service that prohibits illegal activities  and include monitoring or usage limits to detect suspicious behavior. Establish reporting mechanisms for users to flag misuse.
+
+(Copyright Infringement) The internal database used for object detection may contain copyrighted images or content. Using these images without proper licensing/permission could lead to copyright violations.
+* Solution: Ensure that all images in the internal database are properly licensed for use or are open source. Alternatively, create a user-generated content policy where users provide consent for using their images within the application.
+
+Crackers could steal user passwords and location information.
+* Solution: Encrypt sensitive data.
+
+Images of fake artifacts could be used for acts of forgery (deceives the public into believing the artifact is real based on the received location).
+* Allow users to report suspicious images or artifacts that appear to be fake or incorrectly identified.

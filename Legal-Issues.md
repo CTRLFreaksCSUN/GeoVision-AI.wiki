@@ -25,7 +25,7 @@
 * MongoDB has two options: The first is $0.08 per hour and the max storage is 10GB with 2GB of ram. The second option is $0.10 per 1M reads. 
 * The max storage for this plan is 1TB with auto scaling ram. 
 
-## Preventing Users of breaking the law, posting copyrighted works on app, stealing information, etc.
+## Preventing Users From breaking the law, posting copyrighted works on app, stealing information, etc.
 (Misuse for Criminal Activity) The program could be misused for illegal purposes, such as scouting locations for theft, vandalism, or other criminal activities by allowing users to easily identify and locate specific places.
 * Solution: Develop a terms of service that prohibits illegal activities  and include monitoring or usage limits to detect suspicious behavior. Establish reporting mechanisms for users to flag misuse.
 

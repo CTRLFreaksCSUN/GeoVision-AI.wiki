@@ -15,4 +15,4 @@
 * Andrew Hua: Application Developer, Tester, Analyst
 * Kenneth Riles: Backend developer, Researcher, Tester
 * Shadi Zgheib: Backend, ML/AI developer, Tester 
-* Zachary Mclaughlin:
+* Zachary Mclaughlin: Tester
